@@ -1,0 +1,24 @@
+fastapi
+uvicorn
+
+# AI / LLM
+groq
+
+# Deep Learning
+torch==2.4.1+cpu
+torchvision==0.19.1+cpu
+--extra-index-url https://download.pytorch.org/whl/cpu
+
+# RAG Embeddings
+sentence-transformers==3.0.1
+transformers==4.44.2
+
+# Core
+numpy<2
+opencv-python
+python-multipart
+python-dotenv
+pillow
+
+# TTS
+edge-tts
